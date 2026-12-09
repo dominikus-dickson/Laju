@@ -797,3 +797,12 @@ html.jump *,html.jump *::before,html.jump *::after{transition:none !important}
 /* while the page glides to a menu target, the scenes it passes are frozen and faded out */
 .road-pin,.stage{transition:opacity .35s ease}
 html.gliding .road-pin,html.gliding .stage{opacity:0 !important}
+
+/* ---------- labels stack upright: a short vertical tick above the word, no horizontal dash ---------- */
+.eyebrow{flex-direction:column;align-items:flex-start;gap:10px}
+.eyebrow::before{width:1px;height:26px;background:linear-gradient(to bottom,transparent,var(--lime))}
+.road-head .eyebrow,.chapter .eyebrow{align-items:center}
+
+/* ---------- more air between the hero and the ride ---------- */
+.road{margin:30vh 0 6vh}
+@media (max-width:899px){ .road{margin:16vh 0 4vh} }
